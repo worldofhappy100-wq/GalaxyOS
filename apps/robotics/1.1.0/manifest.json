@@ -1,0 +1,49 @@
+{
+  "id": "robotics",
+  "version": "1.1.0",
+  "name": "Robotics",
+  "description": "Discover and operate paired Minecraft turtles.",
+  "icon": "robotics",
+  "category": "apps",
+  "kind": "app",
+  "dependencies": [],
+  "bytes": 27542,
+  "files": [
+    {
+      "path": "advanced.lua",
+      "bytes": 2301,
+      "sha256": "f613edbfde21c10e0a2f10c83a440c9e425647e321742d2d021bc181cdb727f0",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/apps/robotics/1.1.0/advanced.lua"
+    },
+    {
+      "path": "main.lua",
+      "bytes": 12438,
+      "sha256": "d9fe01d7e5b6dbd838b76be904e255af920460d8eec13a09bfbb931bb4062dd4",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/apps/robotics/1.1.0/main.lua"
+    },
+    {
+      "path": "map.lua",
+      "bytes": 2956,
+      "sha256": "aa8158dd56a80e3ce9f0c46d83e9e8e1a0119fb8f258abdd3456508fea071cf7",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/apps/robotics/1.1.0/map.lua"
+    },
+    {
+      "path": "protocol.lua",
+      "bytes": 1825,
+      "sha256": "92e213d96b07ebf612be02e72a2dce12d79661251423a476f9ef0004e548a769",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/apps/robotics/1.1.0/protocol.lua"
+    },
+    {
+      "path": "sha256.lua",
+      "bytes": 2429,
+      "sha256": "c08637cdeacb2b2c959056174b00074253854b89a2f0fad61f5ca88cef87ab87",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/apps/robotics/1.1.0/sha256.lua"
+    },
+    {
+      "path": "turtle_client.lua",
+      "bytes": 5593,
+      "sha256": "8df013e86767e1525fc51508ac0dff42057061e0bd71279dbcf7635bcca94baa",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/apps/robotics/1.1.0/turtle_client.lua"
+    }
+  ]
+}

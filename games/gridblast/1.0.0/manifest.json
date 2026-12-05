@@ -1,0 +1,30 @@
+{
+  "id": "gridblast",
+  "version": "1.0.0",
+  "name": "Block Grid",
+  "description": "Place three sets of pixel pieces on an eight by eight board and chain clears.",
+  "icon": "games",
+  "category": "games",
+  "kind": "engine",
+  "dependencies": [
+    {
+      "id": "games",
+      "version": "1.2.0"
+    }
+  ],
+  "bytes": 6450,
+  "files": [
+    {
+      "path": "logic.lua",
+      "bytes": 1728,
+      "sha256": "5ae833c7e945e3076f3ea34050b7ec30d7ac64f5cac790cbaab74b914c917a2c",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/games/gridblast/1.0.0/logic.lua"
+    },
+    {
+      "path": "main.lua",
+      "bytes": 4722,
+      "sha256": "b1ddaeaf005514ab7d637847131f9ad7b86cccbd95dc718e319f8914eec2de82",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/games/gridblast/1.0.0/main.lua"
+    }
+  ]
+}

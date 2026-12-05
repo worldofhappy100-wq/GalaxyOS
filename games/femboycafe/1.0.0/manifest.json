@@ -1,0 +1,30 @@
+{
+  "id": "femboycafe",
+  "version": "1.0.0",
+  "name": "Femboy Cafe",
+  "description": "Run a relaxed pixel cafe with catboy visitors, drinks and upgrades.",
+  "icon": "games",
+  "category": "games",
+  "kind": "engine",
+  "dependencies": [
+    {
+      "id": "games",
+      "version": "1.2.0"
+    }
+  ],
+  "bytes": 6420,
+  "files": [
+    {
+      "path": "logic.lua",
+      "bytes": 1941,
+      "sha256": "3d6bd307139a8cc618f208cb67dd2777078dc465106e117f5bf374487aa31105",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/games/femboycafe/1.0.0/logic.lua"
+    },
+    {
+      "path": "main.lua",
+      "bytes": 4479,
+      "sha256": "8e75a07ac1293cf976e211733561855736125aa4b4a700df4273b10081458bd5",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/games/femboycafe/1.0.0/main.lua"
+    }
+  ]
+}

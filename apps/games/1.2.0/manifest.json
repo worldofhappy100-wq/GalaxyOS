@@ -1,0 +1,29 @@
+{
+  "id": "games",
+  "version": "1.2.0",
+  "name": "Games",
+  "description": "Launch installed arcade games locally or over rednet.",
+  "icon": "games",
+  "category": "apps",
+  "kind": "app",
+  "dependencies": [],
+  "bytes": 29239,
+  "files": [
+    {
+      "path": "arcade.lua",
+      "bytes": 9984,
+      "sha256": "6c75c336c6080e89ad72a0bf617f4be2f2a4b70cca62fb53c25849bb76ba11c0",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/apps/games/1.2.0/arcade.lua"
+    },
+    {
+      "path": "main.lua",
+      "bytes": 19255,
+      "sha256": "a74c6a2a14fd88d1e2185b6e7af20bcbacb22d581ac12b471ffea8305b95708d",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/apps/games/1.2.0/main.lua"
+    }
+  ],
+  "compatibleWith": [
+    "1.0.0",
+    "1.1.0"
+  ]
+}
