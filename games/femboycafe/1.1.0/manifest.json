@@ -1,0 +1,48 @@
+{
+  "id": "femboycafe",
+  "version": "1.1.0",
+  "name": "Femboy Cafe",
+  "description": "Run a cozy chibi cafe. Take orders, brew drinks, serve desserts and decorate the room.",
+  "icon": "games",
+  "category": "games",
+  "kind": "engine",
+  "dependencies": [
+    {
+      "id": "games",
+      "version": "1.2.0"
+    }
+  ],
+  "bytes": 59445,
+  "files": [
+    {
+      "path": "art.lua",
+      "bytes": 13765,
+      "sha256": "277207863ff1c7e1cd1492b3c05195dfb23c00db5e0daaa426af889304b1c8ee",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/games/femboycafe/1.1.0/art.lua"
+    },
+    {
+      "path": "logic.lua",
+      "bytes": 10247,
+      "sha256": "423f580643331a31f68b6181a2e7a2b7cb2a971498d05a09d33b8c37e4a6f30e",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/games/femboycafe/1.1.0/logic.lua"
+    },
+    {
+      "path": "main.lua",
+      "bytes": 11596,
+      "sha256": "8a50d683632d6e2b64faaf3c34fc4c380bb32adb30c355b23580f6071ddbe2c0",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/games/femboycafe/1.1.0/main.lua"
+    },
+    {
+      "path": "screens.lua",
+      "bytes": 15376,
+      "sha256": "41d23816888a07ab847507379aa7d372b7224254292fb4a9db4ba21393c3ef88",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/games/femboycafe/1.1.0/screens.lua"
+    },
+    {
+      "path": "strings.lua",
+      "bytes": 8461,
+      "sha256": "9f23d3778ca54e990a1ed44c3453f668de97afb7c66f7d4625a7fadc35ce0448",
+      "url": "https://raw.githubusercontent.com/worldofhappy100-wq/GalaxyOS/main/games/femboycafe/1.1.0/strings.lua"
+    }
+  ]
+}
